@@ -1,2 +1,2 @@
-> [!WARNING]
-> **Archived — moved to Codeberg**
+# uh ts just a bunch of dumb lil C++ projects
+ignore this repo actually yeah
